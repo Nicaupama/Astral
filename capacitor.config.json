@@ -1,0 +1,13 @@
+{
+ "appId": "org.umbra.ii",
+ "appName": "Astral",
+ "webDir": "app",
+ "server": {
+  "androidScheme": "http"
+ },
+ "plugins": {
+  "CapacitorHttp": {
+   "enabled": true
+  }
+ }
+}
